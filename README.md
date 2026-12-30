@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="aluqab-logo.webp" width="220" alt="ALUQAB Software">
+</p>
+
 # ALUQAB Linux — N61 🇮🇶
 
 ### Experimental ARM64 Linux on Apple A8
@@ -69,3 +73,25 @@ respective authors.
 ## Official Website
 
 https://aluqabsoftware.com
+## Laboratory Demonstration
+
+Original photographs of ALUQAB Linux running on physical Apple iPhone 6 (N61) hardware.
+
+<p align="center">
+  <img src="n61-system.jpg" width="230">
+  <img src="n61-hardware.jpg" width="230">
+  <img src="n61-input.jpg" width="230">
+</p>
+
+### Initial Framebuffer Demonstration
+
+<p align="center">
+  <img src="n61-framebuffer.jpg" width="320">
+</p>
+
+These photographs document earlier laboratory milestones.
+Touchscreen functionality was confirmed in subsequent tests.
+
+**Research Lead:** Raed Abdul Jabbar Abbas  
+**Organization:** ALUQAB Software  
+**Location:** Baghdad, Iraq 🇮🇶
