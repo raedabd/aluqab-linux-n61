@@ -3,6 +3,14 @@
 </p>
 
 # ALUQAB Linux — N61 🇮🇶
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25813797.svg)](https://doi.org/10.5281/zenodo.25813797)
+
+## Research Publication
+
+- **Published on:** Zenodo
+- **Research Lead:** Raed Abdul Jabbar Abbas
+- **Version:** 0.1.0
+- **DOI:** [10.5281/zenodo.25813797](https://doi.org/10.5281/zenodo.25813797)
 
 ### Experimental ARM64 Linux on Apple A8
 
