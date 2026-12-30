@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you reference this research project, please cite it using the following information."
+title: "ALUQAB Linux N61: Experimental ARM64 Linux on Apple A8"
+authors:
+  - family-names: "Abbas"
+    given-names: "Raed Abdul Jabbar"
+    affiliation: "ALUQAB Software, Baghdad, Iraq"
+repository-code: "https://github.com/raedabd/aluqab-linux-n61"
+url: "https://aluqabsoftware.com"
+keywords:
+  - Linux
+  - ARM64
+  - Apple A8
+  - iPhone 6
+  - Embedded Systems
+  - Hardware Research
+  - ALUQAB Software
+  - Iraq
