@@ -1,18 +1,45 @@
 cff-version: 1.2.0
-message: "If you reference this research project, please cite it using the following information."
+message: "If you reference this research project, please cite the published research report below."
+
 title: "ALUQAB Linux N61: Experimental ARM64 Linux on Apple A8"
+
 authors:
   - family-names: "Abbas"
     given-names: "Raed Abdul Jabbar"
     affiliation: "ALUQAB Software, Baghdad, Iraq"
+    orcid: "https://orcid.org/0009-0001-5203-5059"
+
+version: "0.1.0"
+date-released: "2026-12-30"
+
 repository-code: "https://github.com/raedabd/aluqab-linux-n61"
 url: "https://aluqabsoftware.com"
+
 keywords:
   - Linux
   - ARM64
   - Apple A8
   - iPhone 6
+  - N61
   - Embedded Systems
+  - Operating Systems
   - Hardware Research
   - ALUQAB Software
   - Iraq
+
+preferred-citation:
+  type: report
+  title: "ALUQAB Linux N61: Experimental ARM64 Linux Integration and Hardware Validation on Apple A8"
+  authors:
+    - family-names: "Abbas"
+      given-names: "Raed Abdul Jabbar"
+      affiliation: "ALUQAB Software, Baghdad, Iraq"
+      orcid: "https://orcid.org/0009-0001-5203-5059"
+  doi: "10.5281/zenodo.25813797"
+  year: 2026
+  month: 12
+  date-published: "2026-12-30"
+  version: "0.1.0"
+  publisher:
+    name: "Zenodo"
+  url: "https://zenodo.org/records/25813797"
